@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+storage/project_*/
+storage/layouts/*
+!storage/layouts/.gitkeep
